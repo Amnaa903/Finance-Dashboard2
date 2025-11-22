@@ -1,0 +1,3 @@
+{
+  "/api/spending-stats/route": "app/api/spending-stats/route.js"
+}

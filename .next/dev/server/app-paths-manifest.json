@@ -1,0 +1,7 @@
+{
+  "/api/budget-comparison/route": "app/api/budget-comparison/route.js",
+  "/api/category-breakdown/route": "app/api/category-breakdown/route.js",
+  "/api/monthly-trends/route": "app/api/monthly-trends/route.js",
+  "/api/spending-stats/route": "app/api/spending-stats/route.js",
+  "/page": "app/page.js"
+}
